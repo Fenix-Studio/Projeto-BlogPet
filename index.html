@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuidados Pet</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <h1>Cuidados Pets</h1>
+  <p>Bem-vindo ao nosso blog sobre cachorros de estimação! Aqui, você encontrará informações e dicas úteis sobre como cuidar do seu melhor amigo canino.</p>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="#cuidados-basicos">Cuidados Básicos</a></li>
+      <li><a href="#racas">Raças de Cachorro</a></li>
+      <li><a href="#treinamento">Dicas de Treinamento</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="site-main">
+
+  <section id="cuidados-basicos" class="content-section">
+    <h2>Cuidados básicos com o seu cachorro</h2>
+    <ul>
+      <li><strong>Alimentação:</strong> uma alimentação adequada é essencial...</li>
+      <li><strong>Higiene:</strong> banhos regulares, escovação dos pelos...</li>
+      <li><strong>Vacinas e vermifugação:</strong> mantenha a carteira...</li>
+      <li><strong>Passeios e exercícios:</strong> os cachorros precisam...</li>
+      <li><strong>Consultas ao veterinário:</strong> consulte regularmente...</li>
+    </ul>
+  </section>
+
+  <section id="racas" class="content-section">
+    <h2>Raças de cachorro</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Raça</th>
+          <th>Características</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Labrador Retriever</td>
+          <td>Amigável e leal</td>
+        </tr>
+        <tr>
+          <td>Golden Retriever</td>
+          <td>Afetuoso e brincalhão</td>
+        </tr>
+        <tr>
+          <td>Poodle</td>
+          <td>Inteligente e brincalhão</td>
+        </tr>
+        <tr>
+          <td>Bulldog Inglês</td>
+          <td>Tranquilo e leal</td>
+        </tr>
+        <tr>
+          <td>Pastor Alemão</td>
+          <td>Inteligente e corajoso</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="treinamento" class="content-section">
+    <h2>Dicas para treinamento de cachorro</h2>
+    <ol>
+      <li><strong>Use reforço positivo:</strong> recompense seu cachorro...</li>
+      <li><strong>Seja consistente:</strong> use os mesmos comandos...</li>
+      <li><strong>Não desista:</strong> treinar um cachorro pode ser difícil...</li>
+      <li><strong>Envolva toda a família:</strong> todos devem participar...</li>
+      <li><strong>Considere a ajuda de um profissional:</strong> se você estiver...</li>
+    </ol>
+  </section>
+
+  <section id="interacoes" class="content-section">
+    <h2>Interações com JavaScript</h2>
+
+    <h3>Galeria de Cães</h3>
+    <button id="btn-galeria">Mostrar Galeria</button>
+    <div id="imagens-galeria" class="grade"></div>
+
+    <h3>Dica do Dia</h3>
+    <button id="btn-dica">Ver Dica</button>
+    <p id="dica-texto"></p>
+
+    <h3>Pesquisar Raças</h3>
+    <input type="text" id="campo-filtro" placeholder="Digite ex: amigável">
+    <ul id="resultado-raças"></ul>
+
+    <h3>Conversor de Medidas</h3>
+    <label>Xícaras: <input type="number" id="xicaras" /></label>
+    <button id="btn-converter">Converter</button>
+    <p id="resultado-conversao"></p>
+  </section>
+
+</main>
+</body> 
+<script src="js/script.js"></script>
+<footer class="site-footer">
+  <p>&copy; 2025 Cuidados Pets. Todos os direitos reservados.</p>
+</footer>
+</html>
